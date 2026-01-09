@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Available Air India Flight</title>
+  <link rel="stylesheet" href="bookflight.css">
+</head>
+<body>
+  <div class="form-section">
+    <h2>Available  Air India Flight</h2>
+    <form action="/addflight" method="post">
+    
+	 <label for="source">Source</label>
+      <select name="source" id="source">
+      					<option value="">Select Source</option>
+                        <option value="Pune">Pune</option>
+                        <option value="Mumbai">Mumbai</option> </select>
+
+      <label for="destination">Destination</label>
+       <select name="destination" id="destination">
+       					<option value="">Select Destination</option>
+                        <option value="Pune">Pune</option>
+                        <option value="Mumbai">Mumbai</option></select>
+      <label for="price">Price</label>
+       <input type="text" id="price" name="price">
+
+      <label for="flightCode">Flight Code</label>
+       <select name="flightCode" id="flightCode">
+       					<option value=""></option>
+                      <option value="AI100">AI100</option>
+                        <option value="AI102">AI102</option> </select>
+
+      <label for="flightName">Flight Name</label>
+      <input type="text" id="flightName" name="flightName">
+      
+      <label for="journeyTime">Journey Time</label>
+     <input type="time" id="journeyTime" name="journeyTime">
+      
+      <div class="button-group">
+   
+        <button type="submit" class="book">Add Flight</button>
+           
+        <button type="button" th:onclick="'window.location.href=\'' + @{/homepageback} + '\''" class="back">Back</button>
+        
+      </div>
+    </form>
+  </div>
+</body>
+</html>

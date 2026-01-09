@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html xmlns:th="https://thymeleaf.org">
+<head>
+<meta charset="ISO-8859-1">
+<title>All.html</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css"></link>
+
+</head>
+<body>
+
+  <h4 class="text-center mt-5 bold bg-danger text-white p-3"><span th:text="${title}"></span></h4>
+  
+  <div class="container">
+        
+         <table class="table table-striped table-responsive-md border">
+         	<thead class="table-danger">
+				<tr>
+					<th>Serial Number</th>
+					<th>Passenger Name</th>
+					<th>Date Of Journay</th>
+					<th>Flight Code</th>
+					<th>Flight Class</th>
+					<th>Ticket Id</th>
+					
+					</tr>
+			</thead>
+			<tbody>
+			   <tr th:each="enq:${allh}">
+			     <td><span th:text="${enq.sn}"></span></td>
+			     <td><span th:text="${enq.name}"></span></td>
+			     <td><span th:text="${enq.journeydate}"></span></td>
+			     <td><span th:text="${enq.flightcode}"></span></td>
+			     <td><span th:text="${enq.flightclass}"></span></td>
+			     <td><span th:text="${enq.ticketid}"></span></td>
+			      </tr>			   
+			</tbody>
+         </table>
+      </div>
+  
+  </div>
+	
+
+</body>
+</html>

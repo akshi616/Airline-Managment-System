@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Book Air India Flight</title>
+  <link rel="stylesheet" href="bookflight.css">
+</head>
+<body>
+  <div class="form-section">
+    <h2>Book Air India Flight</h2>
+    <form action="/book" method="post">
+     <label for="name">Passenger Name</label>
+     <input type="text" id="name" name="name">
+     
+     <label for="journeydate">Journey Date</label>
+      <input type="date" id="journeydate"  name="journeydate">
+
+     <label for="flightcode">Flight Code</label>
+       <select name="flightcode" id="flightcode">
+       					<option value=""></option>
+                      <option value="AI100">AI100</option>
+                        <option value="AI102">AI102</option> </select>
+                        
+        <label for="flightclass">Flight Class</label>
+       <select name="flightclass" id="flightclass">
+       					<option value=""></option>
+                      <option value="Business Class">Business Class</option>
+                        <option value="General Class">General Class</option> </select>
+	  <div class="button-group">
+        <button type="submit" class="book">Book Cab</button>
+         <button type="button" class="back" onclick="window.location.href='/homepageback'">Back</button>
+      </div>
+    </form>
+  </div>
+</body>
+</html>
